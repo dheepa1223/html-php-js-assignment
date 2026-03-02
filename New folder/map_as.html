@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Example</title>
+
+<script>
+    // Array
+    let numbers = [10, 20, 30, 40];
+
+    // Array methods
+    numbers.push(50);
+    console.log(numbers);   // [10, 20, 30, 40, 50]
+
+    numbers.pop();
+    console.log(numbers);   // [10, 20, 30, 40]
+
+    let doubled = numbers.map(function(num) {
+        return num * 2;
+    });
+    console.log(doubled);   // [20, 40, 60, 80]
+
+    // Map object
+    let userMap = new Map();
+    userMap.set("name", "Dheepa");
+    userMap.set("role", "Tester");
+
+    console.log(userMap.get("name")); // Dheepa
+    console.log(userMap.get("role")); // Tester
+
+    // Function
+    function add(a, b) {
+        return a + b;
+    }
+
+    console.log(add(5, 10)); // 15
+</script>
+</head>
+<body>
+
+<h2>JavaScript Array, Map and Function</h2>
+</body>
+
+</body>
+</html>

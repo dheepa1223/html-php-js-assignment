@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function clicked()
+        {
+            alert("hai")
+        }
+        function mover()
+        {
+            alert("mouse over");
+        }
+        document.getElementById("buttn").addEventListener("click", clicked)
+    </script>
+</head>
+<body>
+    <!-- <button onclick="clicked()">click here</button>
+    <input onblur="changed()" type="text" />
+    <label onmouseover="mover()" >hello</label> -->
+
+<button id="buttn">click here</button>
+    <input id="id" type="text" />
+    <label onmouseover="lbl" >hello</label>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Car Animation</title>
+  <style>
+    body {
+  margin: 0;
+  overflow: hidden;
+}
+
+/* Road */
+.road {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  background: #444;
+  margin-top: 300px;
+}
+
+/* Car */
+.car {
+  position: absolute;
+  bottom: 20px;
+  left: -200px;
+  animation: moveCar 5s linear infinite;
+}
+
+/* Car body */
+.body {
+  width: 180px;
+  height: 50px;
+  background: red;
+  border-radius: 10px;
+}
+
+/* Wheels */
+.wheel {
+  width: 40px;
+  height: 40px;
+  background: black;
+  border-radius: 50%;
+  position: absolute;
+  bottom: -20px;
+  animation: rotateWheel 1s linear infinite;
+}
+
+.wheel1 {
+  left: 20px;
+}
+
+.wheel2 {
+  right: 20px;
+}
+
+/* Car moving animation */
+@keyframes moveCar {
+  from {
+    left: -200px;
+  }
+  to {
+    left: 100%;
+  }
+}
+
+/* Wheel rotation */
+@keyframes rotateWheel {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+  </style>
+</head>
+<body>
+
+  <div class="road">
+    <div class="car">
+      <div class="body"></div>
+      <div class="wheel wheel1"></div>
+      <div class="wheel wheel2"></div>
+    </div>
+  </div>
+
+</body>
+</html>

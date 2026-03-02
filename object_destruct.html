@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object Destructuring, Copy Arraying, Spread Operator</title>
+</head>
+<body>
+
+
+<script>
+
+// =============================
+// Spread Operator
+// =============================
+
+const arr1 = [1, 2, 3];
+const arr2 = [4, 5, 6];
+
+// Combine arrays
+const combinedArray = [...arr1, ...arr2];
+
+console.log("Combined Array:", combinedArray);
+
+
+// =============================
+// Array Copying
+// =============================
+
+const originalArray = [10, 20, 30];
+
+// Copy using spread operator
+const copiedArray = [...originalArray];
+
+copiedArray.push(40);
+
+console.log("Original Array:", originalArray);
+console.log("Copied Array:", copiedArray);
+
+
+// =============================
+// Multi-line String
+// =============================
+
+const name = "Dheepa";
+const course = "JavaScript";
+
+const message = `Hello ${name},
+
+Welcome to the ${course} Assignment.
+
+This is an example of a multi-line string.
+`;
+
+console.log(message);
+
+
+// =============================
+//  Object Destructuring
+// =============================
+
+const student = {
+    studentName: "Dheepa",
+    age: 25,
+    department: "Computer Science"
+};
+
+// Destructuring
+const { studentName, age, department } = student;
+
+console.log("Name:", studentName);
+console.log("Age:", age);
+console.log("Department:", department);
+
+</script>
+
+</body>
+</html>

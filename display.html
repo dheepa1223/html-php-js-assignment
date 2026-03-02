@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .first-column{
+            display: inline-block;
+            background-color: blue;
+            height:300px;
+            width:46%;
+        }
+        .second-column{
+            display:inline-block ;
+            background-color: green;
+            height:300px;
+            width:50%;
+        }
+        .s-column{
+background-color: green;
+            height:300px;
+            width:50%;
+        }
+        .f-column{
+            background-color: blue;
+  height:300px;
+            width:50%;
+        }
+        .container{
+            display:flex;
+        }
+        .grid_container{
+            display:grid;
+            grid-template-columns: auto auto auto auto;
+            grid-auto-rows:100px;;
+        }
+        .first-item{
+            grid-column-start:1;
+            grid-column-end:3 ;
+        }
+    </style>
+</head>
+<body>
+    <div class="first-column">
+    <h1>
+        heading1
+    </h1>
+    </div>
+    <div class="second-column">
+    <h1>
+        heading1
+    </h1>
+    </div>
+    <div class="container">
+ <div class="f-column">
+    <h1>
+        heading1
+    </h1>
+    </div>
+    <div class="s-column">
+    <h1>
+        heading2
+    </h1>
+    </div>
+    <div class="f-column">
+    <h1>
+        heading3
+    </h1>
+    </div>
+    <div class="s-column">
+    <h1>
+        heading4
+    </h1>
+    </div>
+    
+</div>
+<div class="grid_container">
+<div class="first-item">
+    <h1>
+        heading1
+    </h1>
+    </div>
+    <div class="">
+    <h1>
+        heading2
+    </h1>
+    </div>
+    <div class="second-item">
+    <h1>
+        heading3
+    </h1>
+    </div>
+    <div class="">
+    <h1>
+        heading4
+    </h1>
+    </div>
+</div>
+    <span>
+        span1
+    </span>
+</body>
+</html>

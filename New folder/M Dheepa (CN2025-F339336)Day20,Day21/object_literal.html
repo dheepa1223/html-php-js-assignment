@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced Object Literal</title>
+</head>
+<body>
+    <h2>Enhanced Object Literals</h2>
+<p id="result"></p>
+    <script>
+        let name="Dheepa";
+        let age=25;
+        let key="city";
+
+        let person={
+            name,age,
+            [key]:"chennai",
+            greet()
+            {
+                return `Hi I am ${this.name}`; 
+            }
+        };
+      document.getElementById("result").innerText =
+    person.greet() + "\nAge: " + 
+    person.age +
+     "\nCity: "+person.city;
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <section>
+        <form id="form_val">
+            <div>
+                <label>
+                    First Name
+                </label>
+                <input type="text" id="first_name" />
+            </div>
+
+            <div>
+                <label>
+                    Second Name
+                </label>
+                <input type="text" id="second_name" />
+            </div>
+
+            <div>
+                <label>
+                    Mobile nunmber
+                </label>
+                <input type="number" id="mobile_nunmber" />
+            </div>
+
+            <div>
+                <label>
+                    email
+                </label>
+                <input type="email" id="email" />
+            </div>
+
+            <div>
+                <label>
+                    password
+                </label>
+                <input type="password" id="pwd" />
+            </div>
+
+            <div>
+                <label>
+                    submit
+                </label>
+                <input type="submit" name="submit" />
+            </div>
+        </form>
+    </section>
+    <script>
+document.getElementById("form_val").addEventListener("submit" , function(e){
+    e.preventDefault()
+      let fname=  document.getElementById("first_name").value.trim();
+      if(fname=="")
+      {
+        alert("enter the name properly")
+      }
+      else if(fname.length<3 || fname.length>20)
+      {
+        alert("name length between 3 to 20")
+      }
+      
+      else{
+    alert("successfully")
+}
+    //   document.getElementById("first_name").addEventListener("change",function ch(){
+    //     alert(fname)   });
+});
+
+
+    </script>
+
+</body>
+
+</html>

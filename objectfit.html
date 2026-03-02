@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.box {
+    width: 200px;
+    height: 150px;
+    border: 2px solid black;
+    margin: 10px;
+    display: inline-block;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+}
+
+/* 4 object-fit types */
+.fill    { object-fit: fill; }
+.contain { object-fit: contain; }
+.cover   { object-fit: cover; }
+.none    { object-fit: none; }
+</style>
+</head>
+
+<body>
+    <h3>Object-Fit (4 Types)</h3>
+
+    <div class="box">
+        <img src="website.jpg" class="fill">
+        fill
+    </div>
+
+    <div class="box">
+        <img src="website.jpg" class="contain">
+        contain
+    </div>
+
+    <div class="box">
+        <img src="website.jpg" class="cover">
+        cover
+    </div>
+
+    <div class="box">
+        <img src="website.jpg" class="none">
+        none
+    </div>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+
+    <title>CSS Selectors</title>
+
+    <style>
+        /* 1. Simple Selectors */
+
+        p {
+            color: green;
+        }
+
+        .box {
+            background-color: lightblue;
+        }
+
+        #title {
+            color: red;
+        }
+
+        /* 2. Combinator Selectors */
+
+        div p {
+            color: blue;      /* Descendant */
+        }
+
+        div > span {
+            color: purple;    /* Child */
+        }
+
+        h2 + p {
+            color: orange;    /* Adjacent sibling */
+        }
+
+        h3 ~ p {
+            color: brown;     /* General sibling */
+        }
+
+        /* 3. Pseudo-class Selectors */
+
+        a:hover {
+            color: red;
+        }
+
+        input:focus {
+            background-color: lightyellow;
+        }
+
+        li:first-child {
+            color: darkgreen;
+        }
+
+        /* 4. Pseudo-element Selectors */
+
+        p::first-letter {
+            font-size: 30px;
+            color: red;
+        }
+
+        p::before {
+            content: "👉 ";
+        }
+
+        /* 5. Attribute Selectors */
+
+        input[type="text"] {
+            border: 2px solid blue;
+        }
+
+        a[target="_blank"] {
+            color: green;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 id="title">CSS Selectors Example</h1>
+
+    <div class="box">
+        <p>This paragraph is inside div</p>
+        <span>Child span text</span>
+    </div>
+
+    <h2>Heading</h2>
+    <p>Adjacent paragraph</p>
+
+    <h3>Another Heading</h3>
+    <p>Sibling paragraph 1</p>
+    <p>Sibling paragraph 2</p>
+
+    <h3>List</h3>
+    <ul>
+        <li>Java</li>
+        <li>Selenium</li>
+        <li>Appium</li>
+    </ul>
+
+    <h3>Link</h3>
+    <a href="https://www.google.com" target="_blank">Google</a>
+
+    <h3>Input</h3>
+    <input type="text" placeholder="Enter name">
+
+</body>
+</html>

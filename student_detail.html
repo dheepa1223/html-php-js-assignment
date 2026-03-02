@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Grade Assignment</title>
+</head>
+<body>
+
+<h2>Student Grade Details</h2>
+
+<!-- Select Box -->
+<select id="studentSelect">
+    <option value="">-- Select Student --</option>
+    <option value="0">Person A</option>
+    <option value="1">Person B</option>
+    <option value="2">Person C</option>
+</select>
+
+<br><br>
+
+Name: <input type="text" id="name"><br><br>
+Age: <input type="number" id="age"><br><br>
+Mark: <input type="number" id="mark"><br><br>
+Grade: <input type="text" id="grade"><br><br>
+
+<button onclick="updateData()">Update</button>
+
+<script>
+
+class Grade {
+    constructor(name, age, mark, grade) {
+        this.name = name;
+        this.age = age;
+        this.mark = mark;
+        this.grade = grade;
+    }
+}
+
+// 3 Objects
+let objectA = new Grade("Arun", 21, 85, "A");
+let objectB = new Grade("Bala", 22, 75, "B");
+let objectC = new Grade("Chitra", 20, 90, "A+");
+
+// Store in array (can store 30 data like this)
+let students = [objectA, objectB, objectC];
+
+// Search & display data
+document.getElementById("studentSelect").addEventListener("change", function() {
+
+    let index = this.value;
+
+    if(index !== "") {
+        let data = students[index];
+
+        document.getElementById("name").value = data.name;
+        document.getElementById("age").value = data.age;
+        document.getElementById("mark").value = data.mark;
+        document.getElementById("grade").value = data.grade;
+    }
+});
+
+// Change assignment
+function updateData() {
+
+    let index = document.getElementById("studentSelect").value;
+
+    if(index !== "") {
+        students[index].name = document.getElementById("name").value;
+        students[index].age = document.getElementById("age").value;
+        students[index].mark = document.getElementById("mark").value;
+        students[index].grade = document.getElementById("grade").value;
+
+        alert("Data Updated Successfully!");
+    }
+}
+
+</script>
+
+</body>
+</html>

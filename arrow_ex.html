@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+// Original array
+let numbers = [5, 10, 15];
+
+// Normal function with map
+let doubled = numbers.map(function(num) {
+    return num * 2;
+});
+
+console.log("Doubled:", doubled);   // [10, 20, 30]
+
+// Arrow function with map
+let squared = numbers.map(num => num * num);
+
+console.log("Squared:", squared);   // [25, 100, 225]
+
+
+// Array of objects
+let students = [
+    { studentName: "Arun", marks: 85 },
+    { studentName: "Divya", marks: 92 }
+];
+
+// Get only marks
+let marksList = students.map(s => s.marks);
+console.log("Marks:", marksList);
+
+// forEach example
+students.forEach(s => {
+    console.log("Student:", s.studentName, "- Marks:", s.marks);
+});
+
+</script>
+
+</body>
+</html>
+
+

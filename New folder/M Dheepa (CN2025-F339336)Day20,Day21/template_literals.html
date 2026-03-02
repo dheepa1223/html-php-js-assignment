@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Template Literals Assignment</title>
+</head>
+<body>
+
+<h2>Template Literals Example</h2>
+<p id="output"></p>
+
+<script>
+let name = "Dheepa";
+let marks1 = 80;
+let marks2 = 90;
+
+// Variable call
+let message1 = `My name is ${name}.`;
+
+// Calculation
+let total = `Total Marks = ${marks1 + marks2}`;
+
+// Multi-line string
+let message2 = `
+This is a multi-line string.
+Student Name: ${name}
+Marks 1: ${marks1}
+Marks 2: ${marks2}
+`;
+
+document.getElementById("output").innerText =
+    message1 + "\n" + total + "\n" + message2;
+
+</script>
+
+</body>
+</html>

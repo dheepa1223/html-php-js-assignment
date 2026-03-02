@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+.position{
+    position:fixed;
+    top:20px;
+    right: 30px;
+    height:100px;
+    width: 100px;
+    background-color: lightcoral;
+}
+.position_sticky{
+    position:sticky;
+    bottom:20px;
+    right: 30px;
+    height:100px;
+    width: 100px;
+    background-color: lightcoral;
+}
+.position_rel{
+    position:relative;
+    top:30px;
+    left:40px;
+    background-color: yellow;
+}
+.parent_ele{
+
+}
+.parent_ad{
+
+}
+.menu li{
+    list-style-type: none;
+    display:inline-block;
+    width:100px;
+    padding:2%;
+}
+.menu a{
+    text-decoration: none;
+    color:#fff;
+}
+header{
+    background-color: black;
+}
+.sub_menu{
+    width: 100px;
+    height:100px;
+    display:none;
+    position:relative;
+    left:500px;
+    top:50px;
+}
+.sub_menu li{
+    display: block;
+}
+    </style>
+</head>
+<body>
+    <header class="menu">
+        <ul>
+            <li><a href="#" > Home</a></li>
+            <li><a href="">about</a>
+            <ul class="sub_menu"> 
+                <li><a>about NGO</a> </li>
+                <li><a>about Founder</a> </li>
+                <li><a>about NGO</a> </li>
+            </ul>
+            </li>
+            <li><a href="">contact</a></li>
+            <li><a href="">Gallery</a></li>
+        </ul>
+    </header>
+    <div>
+        
+        <div>
+            <h1>Heading 1</h1>
+            <img src="OIP.jpg" />
+        </div>
+        
+       
+
+    </div>
+     <div class="positon_rel">
+        <h1>Heading4</h1>
+
+    </div>
+   
+    <div class="position">
+        <h1>Heading2</h1>
+
+    </div>
+    <div class="position_sticky">
+        <h1>Heading3</h1>
+        
+
+    </div>
+
+
+</body>
+</html>

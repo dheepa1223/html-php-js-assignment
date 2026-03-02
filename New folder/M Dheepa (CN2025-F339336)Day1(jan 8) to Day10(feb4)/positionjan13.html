@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Position Demo</title>
+
+<style>
+
+/* ===== MENU ===== */
+header{
+    background-color: black;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.menu li{
+    list-style: none;
+    display: inline-block;
+    padding: 15px;
+}
+
+.menu a{
+    color: white;
+    text-decoration: none;
+}
+
+/* ===== POSITION DEMO BOXES ===== */
+
+/* FIXED */
+.fixed-box{
+    position: fixed;
+    top: 80px;
+    right: 20px;
+    width: 120px;
+    height: 80px;
+    background-color: lightcoral;
+    z-index: 3;
+}
+
+/* STICKY */
+.sticky-box{
+    position: sticky;
+    top: 150px;
+    width: 120px;
+    height: 80px;
+    background-color: lightgreen;
+    z-index: 2;
+}
+
+/* RELATIVE */
+.relative-box{
+    position: relative;
+    top: 30px;
+    left: 40px;
+    width: 120px;
+    height: 80px;
+    background-color: yellow;
+    z-index: 1;
+}
+
+/* SCROLL CONTENT */
+.scroll-content{
+    height: 1200px;
+    padding: 20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- MENU -->
+<header>
+    <ul class="menu">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</header>
+
+<!-- FIXED BOX -->
+<div class="fixed-box">
+    FIXED
+</div>
+
+<!-- SCROLL AREA -->
+<div class="scroll-content">
+
+    <h2>Scroll Down </h2>
+
+    <div class="relative-box">
+        RELATIVE
+    </div>
+
+    <br><br><br><br><br><br><br><br>
+
+    <div class="sticky-box">
+        STICKY
+    </div>
+
+    <br><br><br><br><br><br><br><br>
+    <p>Keep scrolling to see the behavior clearly.</p>
+
+</div>
+
+</body>
+</html>

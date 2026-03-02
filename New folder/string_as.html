@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+    var str = " JavaScript Learning ";
+
+// 1. length
+console.log("Length:", str.length);
+
+// 2. trim()
+var trimmed = str.trim();
+console.log("Trimmed:", trimmed);
+
+// 3. toUpperCase()
+console.log("Uppercase:", trimmed.toUpperCase());
+
+// 4. toLowerCase()
+console.log("Lowercase:", trimmed.toLowerCase());
+
+// 5. charAt()
+console.log("Char at index 4:", trimmed.charAt(4));
+
+// 6. indexOf()
+console.log("Index of 'Script':", trimmed.indexOf("Script"));
+
+// 7. lastIndexOf()
+console.log("Last index of 'a':", trimmed.lastIndexOf("a"));
+
+// 8. includes()
+console.log("Includes 'Learn':", trimmed.includes("Learn"));
+
+// 9. startsWith()
+console.log("Starts with 'Java':", trimmed.startsWith("Java"));
+
+// 10. endsWith()
+console.log("Ends with 'ing':", trimmed.endsWith("ing"));
+
+// 11. substring()
+console.log("Substring (0,10):", trimmed.substring(0, 10));
+
+// 12. slice()
+console.log("Slice (-8):", trimmed.slice(-8));
+
+// 13. replace()
+console.log("Replace Learning:", trimmed.replace("Learning", "Basics"));
+
+// 14. replaceAll()
+console.log("Replace All a:", trimmed.replaceAll("a", "@"));
+
+// 15. split()
+var words = trimmed.split(" ");
+console.log("Split:", words);
+
+// 16. concat()
+var newStr = trimmed.concat(" - Easy Course");
+console.log("Concat:", newStr);
+
+// 17. repeat()
+console.log("Repeat:", "JS ".repeat(3));
+
+// 18. padStart()
+console.log("Pad Start:", "5".padStart(3, "0"));
+
+// 19. padEnd()
+console.log("Pad End:", "5".padEnd(3, "0"));
+
+// 20. match()
+console.log("Match 'a':", trimmed.match(/a/g));
+
+// 21. search()
+console.log("Search 'Script':", trimmed.search("Script"));
+</script>
+</head>
+
+<body>
+<h2>String Methods</h2>
+</body>
+</html>

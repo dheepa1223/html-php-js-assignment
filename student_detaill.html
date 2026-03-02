@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h3>Select Class & Search Student</h3>
+
+<!-- Select Class -->
+<select id="classSelect">
+    <option value="">-- Select Class --</option>
+    <option value="A">Class A</option>
+    <option value="B">Class B</option>
+    <option value="C">Class C</option>
+</select>
+
+<br><br>
+
+<!-- Input Box -->
+<input type="text" id="searchInput" placeholder="Enter Name">
+<button onclick="searchStudent()">Search</button>
+
+<p id="result"></p>
+
+<script>
+
+// 3 Class Arrays
+let classA = [
+    { name: "Arun", mark: 85, grade: "A" },
+    { name: "Bala", mark: 72, grade: "B" }
+];
+
+let classB = [
+    { name: "David", mark: 65, grade: "C" },
+    { name: "Esha", mark: 88, grade: "A" }
+];
+
+let classC = [
+    { name: "Gopi", mark: 70, grade: "B" },
+    { name: "Hari", mark: 95, grade: "A+" }
+];
+
+function searchStudent() {
+
+    let selectedClass = document.getElementById("classSelect").value;
+    let input = document.getElementById("searchInput").value.toLowerCase();
+
+    let selectedArray;
+
+    // Choose correct array based on select
+    if (selectedClass === "A") {
+        selectedArray = classA;
+    } 
+    else if (selectedClass === "B") {
+        selectedArray = classB;
+    } 
+    else if (selectedClass === "C") {
+        selectedArray = classC;
+    } 
+    else {
+        document.getElementById("result").innerHTML = "Please Select Class";
+        return;
+    }
+
+    let found = false;
+
+    // Search inside selected class only
+    for (let i = 0; i < selectedArray.length; i++) {
+
+        if (selectedArray[i].name.toLowerCase() === input) {
+
+            document.getElementById("result").innerHTML =
+                "Name: " + selectedArray[i].name +
+                " | Mark: " + selectedArray[i].mark +
+                " | Grade: " + selectedArray[i].grade;
+
+            found = true;
+            break;
+        }
+    }
+
+    if (!found) {
+        document.getElementById("result").innerHTML = "Student Not Found ";
+    }
+}
+
+</script>
+
+</body>
+</html>

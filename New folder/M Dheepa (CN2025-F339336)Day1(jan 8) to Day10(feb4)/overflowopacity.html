@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+/* POSITION */
+.box {
+    width: 120px;
+    height: 80px;
+    background: lightblue;
+    margin: 10px;
+    display: inline-block;
+}
+
+.relative { position: relative; top: 10px; }
+.absolute { position: absolute; top: 10px; right: 10px; background: lightcoral; }
+.fixed    { position: fixed; bottom: 10px; right: 10px; background: lightgreen; }
+.sticky   { position: sticky; top: 0; background: orange; }
+
+/* OVERFLOW */
+.overflow {
+    width: 150px;
+    height: 50px;
+    border: 1px solid black;
+    margin: 10px;
+    overflow: auto;
+}
+
+/* FLOAT */
+.float-box {
+    width: 100px;
+    height: 50px;
+    background: pink;
+    float: left;
+    margin-right: 10px;
+}
+
+/* OPACITY */
+.opacity {
+    width: 100px;
+    height: 50px;
+    background: purple;
+    opacity: 0.5;
+    color: white;
+}
+
+/* TABLE */
+table {
+    border: 2px solid black;
+    border-collapse: collapse;
+}
+
+td {
+    border: 2px solid black;
+    padding: 10px;
+}
+.box1{
+    width: 200px;
+    height: 80px;
+    border: 2px solid  black;
+     overflow: scroll;   
+}
+
+</style>
+</head>
+
+<body>
+
+<h3>Position</h3>
+<div class="box">static</div>
+<div class="box relative">relative</div>
+<div class="box sticky">sticky</div>
+<div class="box absolute">absolute</div>
+<div class="box fixed">fixed</div>
+
+<h3>Overflow</h3>
+<div class="overflow">
+    This is overflow content example.
+</div>
+
+<h3>Float</h3>
+<div class="float-box">Float</div>
+<p>This text wraps around float.</p>
+
+<h3>Opacity</h3>
+<div class="opacity">Opacity</div>
+
+<h3>Table</h3>
+<table>
+<tr>
+    <td>A</td>
+    <td>B</td>
+</tr>
+</table>
+<h3>Overflow Scroll Example</h3>
+
+    <div class="box1">
+        This is a simple overflow scroll example.
+        This content is bigger than the box.
+        So scrollbars will appear.
+    </div>
+
+</body>
+</html>

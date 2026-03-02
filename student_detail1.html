@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h3>Search Student</h3>
+
+<input type="text" id="searchInput" placeholder="Enter Name">
+<button onclick="searchStudent()">Search</button>
+
+<p id="result"></p>
+
+<script>
+
+// 1️⃣ First Array (Class A)
+let classA = [
+    { name: "Arun", mark: 85, grade: "A" },
+    { name: "Bala", mark: 72, grade: "B" },
+    { name: "Chitra", mark: 90, grade: "A+" }
+];
+
+// 2️⃣ Second Array (Class B)
+let classB = [
+    { name: "David", mark: 65, grade: "C" },
+    { name: "Esha", mark: 88, grade: "A" },
+    { name: "Farhan", mark: 75, grade: "B" }
+];
+
+// 3️⃣ Third Array (Class C)
+let classC = [
+    { name: "Gopi", mark: 70, grade: "B" },
+    { name: "Hari", mark: 95, grade: "A+" },
+    { name: "Isha", mark: 60, grade: "C" }
+];
+
+function searchStudent() {
+
+    let input = document.getElementById("searchInput").value.toLowerCase();
+    let allClasses = [classA, classB, classC];
+
+    let found = false;
+
+    // Loop through 3 classes
+    for (let i = 0; i < allClasses.length; i++) {
+
+        for (let j = 0; j < allClasses[i].length; j++) {
+
+            if (allClasses[i][j].name.toLowerCase() === input) {
+
+                document.getElementById("result").innerHTML =
+                    "Name: " + allClasses[i][j].name +
+                    " | Mark: " + allClasses[i][j].mark +
+                    " | Grade: " + allClasses[i][j].grade;
+
+                found = true;
+                break;
+            }
+        }
+
+        if (found) break;
+    }
+
+    if (!found) {
+        document.getElementById("result").innerHTML = "Student Not Found ";
+    }
+}
+
+</script>
+
+</body>
+</html>

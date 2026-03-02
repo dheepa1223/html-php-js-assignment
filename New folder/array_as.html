@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object Example</title>
+
+
+<script>
+    // Single Object
+    let student = {
+        name: "Dheepa",
+        age: 25,
+        course: "JavaScript"
+    };
+
+    // Array of Objects
+    let students = [
+        { name: "Asha", age: 22 },
+        { name: "Ravi", age: 24 },
+        { name: "Dheepa", age: 25 }
+    ];
+
+    // for...in loop for object
+    for (let key in student) {
+        console.log(key + " : " + student[key]);
+    }
+
+    console.log("--------------");
+
+    // for...in loop for array of objects
+    for (let index in students) {
+        console.log(students[index].name + " - " + students[index].age);
+    }
+</script>
+</head>
+<body>
+
+<h2>Object and Array of Objects</h2>
+</body>
+</html>

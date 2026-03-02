@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Template Literal & Symbol Example</title>
+</head>
+<body>
+    <h2>Template Literal & Symbol Example</h2>
+<p id="output"></p>
+
+<script>
+const id = Symbol("userId");
+
+const user = {
+    name: "Dheepa",
+    age: 25,
+    [id]: 101
+};
+
+let message = `My name is ${user.name} and I am ${user.age} years old.`;
+
+document.getElementById("output").innerText = message + 
+    "\nSymbol Value: " + user[id];
+</script>
+
+</body>
+</html>

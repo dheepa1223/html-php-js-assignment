@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mouse & Keyboard Events</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        #box{
+            width: 200px;
+            height: 100px;
+            background-color: lightblue;
+            line-height: 100px;
+            margin: 20px auto;
+            cursor: pointer;
+        }
+
+        input{
+            padding: 8px;
+            width: 200px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Mouse Events</h2>
+
+    <div id="box"
+         onmouseover="mouseOver()"
+         onmouseout="mouseOut()"
+         onclick="mouseClick()">
+         Hover or Click Me
+    </div>
+
+    <h2>Keyboard Events</h2>
+
+    <input type="text"
+           placeholder="Type something..."
+           onkeydown="keyDown(event)"
+           onkeyup="keyUp(event)" />
+
+    <p id="output"></p>
+
+<script>
+
+function mouseOver(){
+    document.getElementById("box").style.backgroundColor = "orange";
+    document.getElementById("box").innerHTML = "Mouse Over!";
+}
+
+function mouseOut(){
+    document.getElementById("box").style.backgroundColor = "lightblue";
+    document.getElementById("box").innerHTML = "Hover or Click Me";
+}
+
+function mouseClick(){
+    alert("Box Clicked!");
+}
+
+function keyDown(event){
+    document.getElementById("output").innerHTML =
+        "Key Down: " + event.key;
+}
+
+function keyUp(event){
+    document.getElementById("output").innerHTML =
+        "Key Released: " + event.key;
+}
+
+</script>
+
+</body>
+</html>
